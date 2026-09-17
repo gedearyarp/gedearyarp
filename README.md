@@ -1,11 +1,11 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00ADD8&height=200&section=header&text=Gede%20Arya&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%40%20Amazon&descSize=20&descAlignY=58&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00ADD8&height=200&section=header&text=I%20Gede%20Arya%20Raditya%20Parameswara&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%40%20Google&descSize=20&descAlignY=58&animation=fadeIn" />
 
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00ADD8&center=true&vCenter=true&width=500&lines=Backend+Engineer+%7C+Distributed+Systems;Building+Things+That+Scale+%F0%9F%9A%80;Competitive+Programmer+%F0%9F%A7%A9;CS+Grad+from+ITB+%F0%9F%8E%93;Ex+Grab+%7C+Xendit+%7C+Mekari" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00ADD8&center=true&vCenter=true&width=500&lines=Backend+Engineer+%7C+Distributed+Systems;Building+Things+That+Scale+%F0%9F%9A%80;Competitive+Programmer+%F0%9F%A7%A9;CS+Grad+from+ITB+%F0%9F%8E%93;Ex+Amazon+%7C+Grab+%7C+Xendit+%7C+Mekari" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -42,9 +42,11 @@ func main() {
     me := Engineer{
         Name:      "I Gede Arya Raditya Parameswara",
         Role:      "Software Engineer",
-        Company:   "Amazon",
+        Company:   "Google",
         Education: "Computer Science @ ITB",
         Interests: []string{
+            "Machine Learning",
+            "AI & ML Infra",
             "Backend Engineering",
             "Distributed Systems",
             "Competitive Programming",
@@ -68,8 +70,13 @@ func main() {
   </tr>
   <tr>
     <td>🟢 Software Engineer</td>
-    <td><a href="https://www.amazon.jobs/">Amazon</a></td>
-    <td>Jan 2025 – Present</td>
+    <td><a href="https://www.google.com/about/careers/applications/jobs/results">Google</a></td>
+    <td>Sep 2026 – Present</td>
+  </tr>
+  <tr>
+    <td>Software Development Engineer</td>
+    <td><a href="https://amazon.com">Amazon</a></td>
+    <td>Jan 2025 – Aug 2026</td>
   </tr>
   <tr>
     <td>Software Engineer</td>
