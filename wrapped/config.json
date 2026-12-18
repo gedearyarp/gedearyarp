@@ -1,0 +1,15 @@
+{
+  "login": "gedearyarp",
+  "displayName": "Arya",
+  "tagline": "Software Engineer at Google. ML infra, London.",
+  "year": null,
+  "career": [
+    { "name": "Google", "role": "Software Engineer", "period": "2026 to now" },
+    { "name": "Amazon", "role": "Software Development Engineer", "period": "2025 to 2026" },
+    { "name": "Grab", "role": "Software Engineer", "period": "2024" },
+    { "name": "Xendit", "role": "Intern to Software Engineer", "period": "2021 to 2024" },
+    { "name": "Mekari", "role": "SWE Intern", "period": "2022" },
+    { "name": "Pintarnya", "role": "SWE Intern", "period": "2022" },
+    { "name": "Sayurbox", "role": "SDE Intern", "period": "2021" }
+  ]
+}

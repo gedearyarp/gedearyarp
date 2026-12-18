@@ -1,28 +1,31 @@
+<!-- Cards in wrapped/cards are regenerated daily by .github/workflows/wrapped.yml. Edit wrapped/config.json to change the text. -->
+
 <div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:00ADD8&height=200&section=header&text=I%20Gede%20Arya%20Raditya%20Parameswara&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%40%20Google&descSize=20&descAlignY=58&animation=fadeIn" />
-
+  <img src="wrapped/cards/hero.svg" width="100%" alt="Arya's GitHub Wrapped" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00ADD8&center=true&vCenter=true&width=500&lines=Backend+Engineer+%7C+Distributed+Systems;Building+Things+That+Scale+%F0%9F%9A%80;Competitive+Programmer+%F0%9F%A7%A9;CS+Grad+from+ITB+%F0%9F%8E%93;Ex+Amazon+%7C+Grab+%7C+Xendit+%7C+Mekari" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/gedearyarp/"><b>LinkedIn</b></a> ·
+  <a href="https://www.instagram.com/gedearyarp/"><b>Instagram</b></a> ·
+  <a href="https://x.com/gedearyarp"><b>X</b></a> ·
+  <a href="https://leetcode.com/gedearyarp/"><b>LeetCode</b></a> ·
+  <a href="https://codeforces.com/profile/gdryrp"><b>Codeforces</b></a> ·
+  <a href="mailto:gdryrp@gmail.com"><b>Email</b></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gedearyarp/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/gedearyarp/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://leetcode.com/gedearyarp/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="https://codeforces.com/profile/gdryrp"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/></a>
-  <a href="mailto:gdryrp@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
+<div align="center">
+  <img src="wrapped/cards/stats.svg" width="100%" alt="GitHub stats this year: contributions, streak, best month, best day, stars, top languages and coding personality" />
+  <br /><br />
+  <img src="wrapped/cards/top.svg" width="100%" alt="Top repos and numbers this year" />
+  <br /><br />
+  <img src="wrapped/cards/career.svg" width="100%" alt="Career so far: Google, Amazon, Grab, Xendit, Mekari, Pintarnya, Sayurbox" />
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gedearyarp&style=for-the-badge&color=00ADD8&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+<br />
 
----
-
-## 👨‍💻 About Me
+<details>
+<summary><b>About me, the Go version</b></summary>
+<br>
 
 ```go
 package main
@@ -58,66 +61,11 @@ func main() {
 }
 ```
 
----
+</details>
 
-## 🏢 Experience
-
-<table align="center">
-  <tr>
-    <th>Role</th>
-    <th>Company</th>
-    <th>Duration</th>
-  </tr>
-  <tr>
-    <td>🟢 Software Engineer</td>
-    <td><a href="https://www.google.com/about/careers/applications/jobs/results">Google</a></td>
-    <td>Sep 2026 – Present</td>
-  </tr>
-  <tr>
-    <td>Software Development Engineer</td>
-    <td><a href="https://amazon.com">Amazon</a></td>
-    <td>Jan 2025 – Aug 2026</td>
-  </tr>
-  <tr>
-    <td>Software Engineer</td>
-    <td><a href="https://grab.com">Grab</a></td>
-    <td>Mar 2024 – Dec 2024</td>
-  </tr>
-  <tr>
-    <td>Software Engineer</td>
-    <td><a href="https://xendit.co">Xendit</a></td>
-    <td>Sep 2023 – Feb 2024</td>
-  </tr>
-  <tr>
-    <td>Software Engineer (Part-Time)</td>
-    <td><a href="https://xendit.co">Xendit</a></td>
-    <td>Aug 2022 – Sep 2023</td>
-  </tr>
-  <tr>
-    <td>SWE Intern</td>
-    <td><a href="https://pintarnya.com">Pintarnya</a></td>
-    <td>May 2022 – Aug 2022</td>
-  </tr>
-  <tr>
-    <td>SWE Intern</td>
-    <td><a href="https://mekari.com">Mekari</a></td>
-    <td>Jan 2022 – Jul 2022</td>
-  </tr>
-  <tr>
-    <td>SWE Intern</td>
-    <td><a href="https://xendit.co">Xendit</a></td>
-    <td>Oct 2021 – Jan 2022</td>
-  </tr>
-  <tr>
-    <td>SDE Intern</td>
-    <td><a href="https://sayurbox.com">Sayurbox</a></td>
-    <td>Jul 2021 – Oct 2021</td>
-  </tr>
-</table>
-
----
-
-## 🚀 Tech Stack
+<details>
+<summary><b>Tech stack</b></summary>
+<br>
 
 <details open>
 <summary><b>🧩 Languages</b></summary>
@@ -175,7 +123,7 @@ func main() {
 
 </details>
 
-<details>
+<details open>
 <summary><b>🧰 Tools & Others</b></summary>
 <br>
 
@@ -188,58 +136,12 @@ func main() {
 
 </details>
 
----
+</details>
 
-## 📊 GitHub Stats
+<br />
 
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=gedearyarp&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ADD8&icon_color=00ADD8" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gedearyarp&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ADD8" height="165" alt="Top Langs" />
-
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=gedearyarp&theme=tokyonight&hide_border=true&background=0d1117&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8" alt="GitHub Streak" />
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gedearyarp&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies" />
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gedearyarp&bg_color=0d1117&color=00ADD8&line=00ADD8&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gedearyarp/gedearyarp/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gedearyarp/gedearyarp/output/github-contribution-grid-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/gedearyarp/gedearyarp/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-<div align="center">
-
-  ### 💬 Random Dev Quote
-  ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:0d1117&height=100&section=footer" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gedearyarp&style=flat-square&color=121212&label=profile+views" alt="Profile views" />
+  <br />
+  <sub>Wrapped cards refresh every day via GitHub Actions.</sub>
+</p>
